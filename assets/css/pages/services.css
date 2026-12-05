@@ -616,7 +616,7 @@
     .cta-banner-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(90deg, rgba(10, 25, 47, 0.94) 0%, rgba(17, 34, 64, 0.85) 45%, rgba(10, 25, 47, 0.65) 100%);
+      background: linear-gradient(90deg, rgba(21, 44, 77, 0.92) 0%, rgba(30, 63, 109, 0.82) 45%, rgba(21, 44, 77, 0.65) 100%);
       z-index: 1;
     }
     .cta-decorative-flight {
@@ -684,7 +684,6 @@
       .nav-menu { display: none; }
       .nav-hamburger { display: flex; }
       .features-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-      .feature-item:nth-child(2) { border-right: none; }
       .steps-flow { grid-template-columns: repeat(2, 1fr); gap: 30px; }
       .steps-flow::before { display: none; }
       .services-hero-inner { gap: 32px; }
@@ -737,9 +736,7 @@
         margin-bottom: 28px;
       }
       .arrange-grid { grid-template-columns: 1fr; }
-      .features-grid { grid-template-columns: 1fr; }
-      .feature-item { border-right: none; border-bottom: 1px solid var(--border-warm); padding-bottom: 12px; }
-      .feature-item:last-child { border-bottom: none; }
+      .features-grid { grid-template-columns: 1fr; gap: 12px; }
       .steps-flow { grid-template-columns: 1fr; }
       .faqs-grid { grid-template-columns: 1fr; }
       .polaroid-collage-container { height: 380px; }
